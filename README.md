@@ -15,7 +15,7 @@
 Software Engineer dari Indonesia 🇮🇩 yang lagi bangun ekosistem belajar Python paling santai di Instagram **@koala.python**. Fokus bikin coding jadi gak nakutin buat pemula.
 
 🌱 **Lagi ngerjain:** Koala Python Course - 30 Hari Jago Python  
-📫 **Reach me:** @boedifiqih di IG • @lerryleer33 di 【entity-GitHub¦canonical_name=GitHub】
+📫 **Reach me:** @boedifiqih di IG • @lerryleer33 di 【https://github.com/lerryleer33】
 
 </div>
 
