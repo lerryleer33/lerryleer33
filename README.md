@@ -1,41 +1,108 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF88&height=200&section=header&text=Boedi%20Fiqih&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20x%20Koala%20Python%20🐨&descAlignY=55&descAlign=50" />
-
-  <h3>Software Engineer | Python Educator | @koala.python Founder</h3>
-
-  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FF88&center=true&vCenter=true&width=450&lines=Python+Educator;Software+Engineer;Building+koala.python" />
-  </p>
-</div>
-
-<div align="center">
-
-### 🐨 About Me
-
-Software Engineer dari Indonesia 🇮🇩 yang lagi bangun ekosistem belajar Python paling santai di Instagram **@koala.python**. Fokus bikin coding jadi gak nakutin buat pemula.
-
-🌱 **Lagi ngerjain:** Koala Python Course - 30 Hari Jago Python  
-📫 **Reach me:** @boedifiqih di IG • @lerryleer33 di https://github.com/lerryleer33
-
-</div>
-
----
-
-<div align="center">
-  <h3>⚡ Tech Stack</h3>
-  <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,tailwind,git,github,vscode&perline=8" />
-</div>
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF88&height=220&section=header&text=Boedi%20Fiqih&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20x%20Koala%20Python%20%F0%9F%90%A8&descAlignY=57&descAlign=50" width="100%" alt="Boedi Fiqih, Software Engineer x Koala Python" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Software+Engineer+dari+Indonesia;Python+Educator;Founder+%40koala.python;Coding+itu+gak+harus+nakutin+%F0%9F%90%A8" alt="Software Engineer, Python Educator, Founder koala.python" />
+ 
 <br/>
-
-<div align="center">
-  <img height="170em" src="https://【entity-github¦canonical_name=GitHub】-readme-stats.vercel.app/api?username=lerryleer33&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lerryleer33&theme=tokyonight&hide_border=true&background=0D1117" />
+ 
+[![Instagram Koala Python](https://img.shields.io/badge/@koala.python-00FF88?style=for-the-badge&logo=instagram&logoColor=000000)](https://instagram.com/koala.python)
+[![Instagram Boedi](https://img.shields.io/badge/@boedifiqih-0D1117?style=for-the-badge&logo=instagram&logoColor=00FF88)](https://instagram.com/boedifiqih)
+[![GitHub](https://img.shields.io/badge/lerryleer33-0D1117?style=for-the-badge&logo=github&logoColor=00FF88)](https://github.com/lerryleer33)
+ 
+<img src="https://komarev.com/ghpvc/?username=lerryleer33&style=flat-square&color=00FF88&label=Profile+views" alt="Jumlah kunjungan profil" />
+ 
 </div>
-
+ 
 ---
-
+ 
+## 🐨 Tentang Saya
+ 
+Halo! Saya **Boedi Fiqih**, Software Engineer dari Indonesia 🇮🇩. Saya lagi bangun ekosistem belajar Python paling santai di Instagram lewat **[@koala.python](https://instagram.com/koala.python)**, biar coding gak lagi nakutin buat pemula.
+ 
+```python
+class BoediFiqih:
+    role     = ["Software Engineer", "Python Educator"]
+    founder  = "@koala.python"
+    lokasi   = "Indonesia"
+    membangun = "Koala Python Course: 30 Hari Jago Python"
+ 
+    def motto(self):
+        return "Santai aja, yang penting konsisten 🐨"
+```
+ 
+---
+ 
+## 🌱 Koala Python Course: 30 Hari Jago Python
+ 
+Belajar pelan-pelan, sedikit tiap hari, langsung praktik.
+ 
+| Minggu | Fokus | Hasil yang dikejar |
+| :---: | :--- | :--- |
+| 1 | Variabel, tipe data, input/output | Kalkulator sederhana |
+| 2 | Percabangan dan perulangan | Game tebak angka |
+| 3 | Function, list, dictionary | Aplikasi to-do di terminal |
+| 4+ | File, library, mini project | Project pertama buat portofolio |
+ 
+<details>
+<summary><b>Kenapa belajar bareng Koala?</b></summary>
+<br/>
+ 
+- 🐨 Bahasanya santai, istilah sulit dijelasin pakai contoh sehari-hari.
+- 🧩 Materinya dipecah kecil-kecil, jadi gak bikin kewalahan.
+- 💻 Setiap materi ada latihannya, bukan cuma teori.
+ 
+</details>
+ 
+---
+ 
+## ⚡ Tech Stack
+ 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,100:000000&height=100&section=footer&text=&fontSize=30&fontColor=fff&animation=fadeIn" />
+ 
+**Bahasa dan framework**
+ 
+<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,tailwind" alt="Python, JavaScript, React, Node.js, Tailwind CSS" />
+ 
+**Tools**
+ 
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
+ 
 </div>
+ 
+---
+ 
+## 📊 Statistik GitHub
+ 
+<div align="center">
+ 
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=lerryleer33&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9" alt="Statistik GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lerryleer33&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9" alt="Bahasa yang paling sering dipakai" />
+ 
+<br/>
+ 
+<img src="https://streak-stats.demolab.com/?user=lerryleer33&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideNums=C9D1D9&currStreakNum=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Streak kontribusi" />
+ 
+</div>
+ 
+<!--
+## 🚀 Project Pilihan
+Hapus tanda komentar, lalu ganti NAMA_REPO dengan nama repo kamu.
+ 
+[![Project](https://github-readme-stats.vercel.app/api/pin/?username=lerryleer33&repo=NAMA_REPO&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9)](https://github.com/lerryleer33/NAMA_REPO)
+-->
+ 
+---
+ 
+## 🤝 Yuk Ngobrol
+ 
+Mau belajar Python, kolaborasi konten, atau diskusi soal project? DM aja ke **[@boedifiqih](https://instagram.com/boedifiqih)** atau mampir ke **[@koala.python](https://instagram.com/koala.python)**.
+ 
+<div align="center">
+ 
+⭐ *Kalau konten dan project saya membantu, boleh banget kasih star!*
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,100:000000&height=110&section=footer" width="100%" alt="" />
+ 
+</div>
+ 
