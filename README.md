@@ -60,13 +60,29 @@ Belajar pelan-pelan, sedikit tiap hari, langsung praktik.
  
 <div align="center">
  
-**Bahasa dan framework**
+**Bahasa**
  
-<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,tailwind" alt="Python, JavaScript, React, Node.js, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,php,java,cpp,rust&perline=8" alt="Python, JavaScript, TypeScript, HTML, CSS, PHP, Java, C++, Rust" />
+ 
+**Frontend**
+ 
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,bootstrap,vite&perline=8" alt="React, Next.js, Vue, Tailwind CSS, Bootstrap, Vite" />
+ 
+**Backend**
+ 
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi,laravel&perline=8" alt="Node.js, Express, Django, Flask, FastAPI, Laravel" />
+ 
+**AI dan Machine Learning**
+ 
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=8" alt="TensorFlow, PyTorch, scikit-learn, OpenCV" />
+ 
+**Database**
+ 
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase,supabase&perline=8" alt="MySQL, PostgreSQL, MongoDB, SQLite, Firebase, Supabase" />
  
 **Tools**
  
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,figma,vercel&perline=8" alt="Git, GitHub, VS Code, Docker, Linux, Postman, Figma, Vercel" />
  
 </div>
  
