@@ -92,8 +92,8 @@ Belajar pelan-pelan, sedikit tiap hari, langsung praktik.
  
 <div align="center">
  
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lerryleer33&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9" alt="Statistik GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lerryleer33&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9" alt="Bahasa yang paling sering dipakai" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=lerryleer33&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9" alt="Statistik GitHub" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=lerryleer33&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9" alt="Bahasa yang paling sering dipakai" />
  
 <br/>
  
@@ -105,7 +105,7 @@ Belajar pelan-pelan, sedikit tiap hari, langsung praktik.
 ## 🚀 Project Pilihan
 Hapus tanda komentar, lalu ganti NAMA_REPO dengan nama repo kamu.
  
-[![Project](https://github-readme-stats.vercel.app/api/pin/?username=lerryleer33&repo=NAMA_REPO&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9)](https://github.com/lerryleer33/NAMA_REPO)
+[![Project](https://github-stats-extended.vercel.app/api/pin/?username=lerryleer33&repo=NAMA_REPO&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9)](https://github.com/lerryleer33/NAMA_REPO)
 -->
  
 ---
